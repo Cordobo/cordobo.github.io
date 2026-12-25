@@ -1,0 +1,13 @@
+# Cordobo
+
+> All of Cordobo's web projects in one place: printable coloring pages, learning for curious kids, the angularx-qrcode library, a blog and the company Hirango.
+
+## Projects
+
+- [Dyky](https://dyky.net/): Free printable coloring pages: animals, vehicles, nature, mandalas
+- [Cordobo Blog](https://cordobo.com/): My personal blog
+- [angularx-qrcode](https://github.com/Cordobo/angularx-qrcode): My open source QR code generator library for Angular
+- [Kostenlose Ausmalbilder](https://ausmalbildkostenlos.de/): 12.000+ Ausmalbilder als PDF, sofort zum Ausdrucken
+- [Zingoo](https://zingoo.de/): Mandalas und Einhörner online ausmalen oder ausdrucken
+- [Linguapedia](https://linguapedia.org/): Lernen für neugierige Kinder, mit der Quiz-App Knobilo
+- [Hirango](https://www.hirango.com/): Meine Firma: Recruiting-Software eCruite und AI Prozessberatung
